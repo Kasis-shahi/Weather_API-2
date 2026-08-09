@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather forecast</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+
+   <style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+
+</head>
+<body class="bg-[url('bg.jpg')] bg-cover bg-no-repeat bg-center h-screen flex items-center justify-center">
+    <!-- //todo big container  -->
+   
+    <div class="h-96 w-5/6 border-white/30
+    shadow-lg shadow-black rounded-3xl bg-white/20 border-2 flex flex-col gap-14 p-4" id="container ">
+
+<!-- //todo 1st part form -->
+       <form id="searchBar" class="w-full  flex flex-col gap-6 items-center">
+
+<!-- //todo 1st div  -->
+        <div class="flex h-10  bg-white w-full rounded-2xl">
+            <i class="fa-solid fa-magnifying-glass p-3 justify-around"></i>
+
+    <input
+        id="cityInput"
+        type="text"
+        placeholder="Search the city"
+        class=" outline-none text-center bg-transparent w-full"
+    >
+        </div>
+
+    
+<!-- //todo 2nd thing  -->
+    <button class=" w-28 rounded-2xl h-8 bg-white shadow-sm shadow-amber-200 hover:cursor-pointer font-poppins" type="submit">Enter</button>
+    
+</form>
+
+        <!-- //todo 2nd part  -->
+        <div id="result">
+            <p></p>
+             <img class="w-28 hidden m-auto" src="sun.png" alt="">
+             <img class="w-28 hidden m-auto" src="rain.png" alt="">
+        </div>
+
+
+
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>
